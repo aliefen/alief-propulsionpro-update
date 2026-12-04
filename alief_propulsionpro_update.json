@@ -1,0 +1,18 @@
+{
+  "kind": "update",
+  "product": "ALIEF_PROPULSIONPRO",
+  "version": "1.3.1",
+  "date": "2026-12-04",
+  "file": "ALIEF_PROPULSIONPRO_Setup_1.3.1.exe",
+  "size": 79438865,
+  "sha256": "7022db45af00a305ba797497a012b061cca66aa79fa5b5388fd63436731ae0f1",
+  "notes": [
+    "Offset demihull yang tidak cocok dengan data lambung tidak lagi dipakai (sebelumnya tahanan katamaran bisa 3x terlalu besar)",
+    "Impor model 3D: baseline otomatis dari badan kapal, peringatan baseline salah, offset di atas tepi model diperbaiki",
+    "Penjelasan bila daya mesin tidak terpakai penuh + tombol \"Match the pitch automatically\""
+  ],
+  "min_version": "",
+  "url": "https://raw.githubusercontent.com/aliefen/alief-propulsionpro-update/main/ALIEF_PROPULSIONPRO_Setup_1.3.1.exe",
+  "issuer": "PT. Alief Energy Utama",
+  "signature": "MDj2VSaDDwv6UyKD8SZnhfmqYwt9IEyH4iJpF1I2CmYjTncZ2ssfkzbkVtLzaFrZ0htqde22y9Mc+dJIQlcvBA=="
+}
