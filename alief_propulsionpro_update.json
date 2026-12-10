@@ -1,18 +1,17 @@
 {
   "kind": "update",
   "product": "ALIEF_PROPULSIONPRO",
-  "version": "1.3.2",
+  "version": "1.3.3",
   "date": "2026-12-10",
-  "file": "ALIEF_PROPULSIONPRO_Setup_1.3.2.exe",
-  "size": 80020551,
-  "sha256": "5b8b2c38f4856b1b1dc647bb1ca150f42736d8783b6074319edeb11a8e82bd5f",
+  "file": "ALIEF_PROPULSIONPRO_Setup_1.3.3.exe",
+  "size": 80037631,
+  "sha256": "833e893e180cb132be170f547bce313ea85ca02b6d124590b982b80ecfacfe43",
   "notes": [
-    "Bollard pull 20 - 110 % MCR (10 titik), studi pitch bollard pull vs kecepatan, kurva batas mesin high speed diperbaiki",
-    "Propeller sizing: daftar kandidat pitch berperingkat (jumlah daun / AE/A0) + grafik batang",
-    "Kalkulator luas dari panjang x lebar / tinggi, pilihan lingkungan Beaufort 0-8, roda mouse tidak lagi mengubah nilai"
+    "Bollard pull: KT0/KQ0 skala penuh (ITTC), kurva batas mesin menurut rpm nominal (mesin > 1000 rpm), pembanding empiris (D x PD)^(2/3)",
+    "Pemeriksaan rentang metode hambatan (Holtrop / van Oortmerssen) dengan peringatan di hasil dan laporan"
   ],
   "min_version": "",
-  "url": "https://raw.githubusercontent.com/aliefen/alief-propulsionpro-update/main/ALIEF_PROPULSIONPRO_Setup_1.3.2.exe",
+  "url": "https://raw.githubusercontent.com/aliefen/alief-propulsionpro-update/main/ALIEF_PROPULSIONPRO_Setup_1.3.3.exe",
   "issuer": "PT. Alief Energy Utama",
-  "signature": "Yq1kmF6XPXe+DYKe3cSgYks0Xq6nB1mcPRCWwu/oHtZobxdvQHY4L2J/ABv6iPGsDaHxBljH7R21z8D5gd9XDw=="
+  "signature": "oSmfZiKEZC/Bce5QAQbBUmo0U82crIUnrdLYmYL8D2te/MTjpDsM4/x51oMYpHVPxOm8zzQRJ2ZB5QUgwYvWBQ=="
 }
