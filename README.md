@@ -9,4 +9,4 @@ Berkas update otomatis **ALIEF PROPULSION PRO** (PT. Alief Energy Utama).
 
 Program yang sudah terpasang (versi 1.3.0 ke atas) memeriksa berkas ini saat dibuka. Installer hanya dipasang bila tanda tangan, ukuran dan SHA-256 cocok. Lisensi, proyek dan katalog mesin pengguna tetap setelah update.
 
-Versi terbaru: **1.3.1** (2026-12-04)
+Versi terbaru: **1.3.2** (2026-12-10)
