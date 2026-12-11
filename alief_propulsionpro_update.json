@@ -1,17 +1,18 @@
 {
   "kind": "update",
   "product": "ALIEF_PROPULSIONPRO",
-  "version": "1.3.4",
+  "version": "1.3.5",
   "date": "2026-12-11",
-  "file": "ALIEF_PROPULSIONPRO_Setup_1.3.4.exe",
-  "size": 80055899,
-  "sha256": "df49f5483ea672393fb698ec6bf51b8e8ae618ebe91961ac36c5301c18a2bdf3",
+  "file": "ALIEF_PROPULSIONPRO_Setup_1.3.5.exe",
+  "size": 80449835,
+  "sha256": "afc5cd582b5acd7c74678eb8f1de75faff30d9fc3ce517a55d366a17eab79422",
   "notes": [
-    "Bollard pull: pilihan metode perhitungan - Software (open-water series) atau Excel sheet (T = 2/3 x D x P x N, BP = T x eta x k / c)",
-    "Metode Excel: tabel faktor konfigurasi tug, efisiensi, jumlah mesin dan kurva propeller demand bisa diubah; tabel, grafik dan laporan"
+    "Sea trial: beban mesin dari 4 indikator (fuel notch / rack, governor, boost air, exhaust T/C inlet terkoreksi) dan rata-ratanya",
+    "Sea trial: kolom input Governor %, tabel dan grafik beban per indikator, peringatan bila satu indikator menyimpang",
+    "Sea trial: optimasi pitch dari hasil trial (model dikalibrasi ke trial) dengan perkiraan indikator mesin setelah koreksi"
   ],
   "min_version": "",
-  "url": "https://raw.githubusercontent.com/aliefen/alief-propulsionpro-update/main/ALIEF_PROPULSIONPRO_Setup_1.3.4.exe",
+  "url": "https://raw.githubusercontent.com/aliefen/alief-propulsionpro-update/main/ALIEF_PROPULSIONPRO_Setup_1.3.5.exe",
   "issuer": "PT. Alief Energy Utama",
-  "signature": "AlVkLXMj1JW059YV3IqyNHAr9InZBClQAXGi/3x2NQK6jxgA19B6GVUarIBYG/8FFbEN/+b/QNgbjpTDMvTwAA=="
+  "signature": "gg75Fin3cMt/yvEwrhMhiUbraSkZ42fYvK9kuz+LZ2f/2iAtdsryhK8hcfkkgFKJwXnI582g2jud9n3wo5dDCg=="
 }
