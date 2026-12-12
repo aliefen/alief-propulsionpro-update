@@ -1,18 +1,18 @@
 {
   "kind": "update",
   "product": "ALIEF_PROPULSIONPRO",
-  "version": "1.3.5",
-  "date": "2026-12-11",
-  "file": "ALIEF_PROPULSIONPRO_Setup_1.3.5.exe",
-  "size": 80449835,
-  "sha256": "afc5cd582b5acd7c74678eb8f1de75faff30d9fc3ce517a55d366a17eab79422",
+  "version": "1.3.6",
+  "date": "2026-12-12",
+  "file": "ALIEF_PROPULSIONPRO_Setup_1.3.6.exe",
+  "size": 80517527,
+  "sha256": "85111256a965e09d41ebd84073301c1ba2b436933dafb1c88cb419ada58089d0",
   "notes": [
-    "Sea trial: beban mesin dari 4 indikator (fuel notch / rack, governor, boost air, exhaust T/C inlet terkoreksi) dan rata-ratanya",
-    "Sea trial: kolom input Governor %, tabel dan grafik beban per indikator, peringatan bila satu indikator menyimpang",
-    "Sea trial: optimasi pitch dari hasil trial (model dikalibrasi ke trial) dengan perkiraan indikator mesin setelah koreksi"
+    "NavCad link: impor proyek NavCad 2021 (.hcnc) menjadi proyek ALIEF lengkap, dengan pemeriksaan data input",
+    "NavCad link: perbandingan hasil NavCad dan ALIEF per kecepatan, termasuk propulsi ALIEF dengan tahanan NavCad; bab baru di laporan",
+    "NavCad link: ekspor ke NavCad - script NavCad Premium, file mesin (.engn) dan file proyek (.hcnc)"
   ],
   "min_version": "",
-  "url": "https://raw.githubusercontent.com/aliefen/alief-propulsionpro-update/main/ALIEF_PROPULSIONPRO_Setup_1.3.5.exe",
+  "url": "https://raw.githubusercontent.com/aliefen/alief-propulsionpro-update/main/ALIEF_PROPULSIONPRO_Setup_1.3.6.exe",
   "issuer": "PT. Alief Energy Utama",
-  "signature": "gg75Fin3cMt/yvEwrhMhiUbraSkZ42fYvK9kuz+LZ2f/2iAtdsryhK8hcfkkgFKJwXnI582g2jud9n3wo5dDCg=="
+  "signature": "PgTN/M6Bmxt/xeJHxQ+5eARnbRywDktG2UoldkY0r/KGu+D4iXWw+c8v60MQJACVuZ6DyOeE9o1BxBWFKlzxCQ=="
 }
