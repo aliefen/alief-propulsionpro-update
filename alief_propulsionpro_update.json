@@ -1,18 +1,18 @@
 {
   "kind": "update",
   "product": "ALIEF_PROPULSIONPRO",
-  "version": "1.3.7",
-  "date": "2026-12-15",
-  "file": "ALIEF_PROPULSIONPRO_Setup_1.3.7.exe",
-  "size": 81158630,
-  "sha256": "64a5abe165a6fe18ad325f0dce0fe1d7d4c4c95a741b432959bf23764b5273b9",
+  "version": "1.3.8",
+  "date": "2026-12-19",
+  "file": "ALIEF_PROPULSIONPRO_Setup_1.3.8.exe",
+  "size": 83888636,
+  "sha256": "2951b8c6442e6dfc7a912b4265ffb643b824d5dc58fbccc484752cc04da7a057",
   "notes": [
-    "Katalog gearbox baru: 146 gearbox FADA, Twin Disc, Reintjes, Niigata (Hitachi Nico), Dong-I, Kanzaki - rasio, kapasitas, cek terhadap mesin",
-    "Katalog mesin + 66: Ningdong (Ningbo CSI), GM Detroit Diesel 71/92/149, GM EMD 645/710, Niigata MG..HX",
-    "Optimasi mesin & gearbox dapat memakai rasio katalog gearbox; perbaikan tampilan hasil optimasi (sejak 1.3.5)"
+    "Perusahaan tersimpan: setiap perusahaan yang pernah dipakai tersimpan dengan logonya dan dapat dipanggil lagi (ekspor / impor)",
+    "Pola gelombang (halaman 4c + laporan): tampilan realistis, peta elevasi dan profil gelombang pada kecepatan tertentu, monohull dan katamaran",
+    "Rasio gearbox terbaik (halaman 6b + laporan): rasio agar kecepatan dan / atau bollard pull target tercapai, dari katalog gearbox"
   ],
   "min_version": "",
-  "url": "https://raw.githubusercontent.com/aliefen/alief-propulsionpro-update/main/ALIEF_PROPULSIONPRO_Setup_1.3.7.exe",
+  "url": "https://raw.githubusercontent.com/aliefen/alief-propulsionpro-update/main/ALIEF_PROPULSIONPRO_Setup_1.3.8.exe",
   "issuer": "PT. Alief Energy Utama",
-  "signature": "TEtIJyp45WuHpSO4eoix4Zl2n9y5pNiuXwqA1rEaefwrw/cS2N/e17mn0nGzKBRK17cKKWJkE61pIlYWizgzAw=="
+  "signature": "IfD+GJ8t6rUxDCuZWgxon+dIAtDGZ5PpP6/1XYZlGADw11bafU/iGTDlLMGOO9EL6CmNGTmAhEgJb8DyOziYBw=="
 }
